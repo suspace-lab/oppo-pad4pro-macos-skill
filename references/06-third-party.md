@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Shark-en | `assets/apk/Shark-en_2.6.10.apk` | <https://github.com/kpgc10kai/Shark-en>，release 2.6.10，GPL-3.0 | 上游 Shark 的社区分支（上游 2026-11 移除了源码仓库）。许可全文：`assets/licenses/Shark-en-GPL-3.0.txt`。再分发 APK 需遵守 GPL-3.0，并保留源码获取方式 |
 | KernelSU | `assets/apk/KernelSU_v3.3.2_official.apk` | <https://github.com/tiann/KernelSU>，从实测设备拉取的官方 v3.3.2 | GPL-3.0。许可全文：`assets/licenses/KernelSU-GPL-3.0.txt`。与强解工具内置的 v3.3.1 同签名 |
-| 官方 Shark | `assets/apk/Shark_official_2.6.35.apk` | 实测设备上由 2.6.26 自动更新到的 2.6.35 | 作者没有在本技能中声明开源许可；仅作为回滚备份原样收录。再分发前请自行确认授权 |
+| 官方 Shark | `assets/apk/Shark_official_2.6.35.apk` | 上游发布：[GitHub Yunnijian/Shark-Releases v2.6.35](https://github.com/Yunnijian/Shark-Releases/releases/tag/v2.6.35) / [Gitee](https://gitee.com/puci1/Shark/releases)；SHA-256 `78ab80d7…`（本地已核对） | 作者没有在本技能中声明开源许可；仅作为可选回滚。公开仓库不托管，需自行从上游 release 下载；再分发前请确认授权 |
 | 欧加真8E强解 | `assets/exe/oplus8e-unlock-original.exe`、`assets/exe/oplus8e-unlock-SharkEn-fixed.exe` | 用户提供；原始作者/许可未声明 | 第三方闭源工具；原样收录用于备份/复现，再分发前请自行确认授权。修复版只是替换了其中两个 PyInstaller 归档条目 |
 | 工程 ABL | `assets/img/abl_ubl.img` | 原强解工具内置 | 无独立许可；仅适用于 OPD2409 对应环境，属于高风险固件，按原样提供，不保证可再分发。不要用于其他设备/固件 |
 | 原厂 ABL 备份 | `assets/img/abl_stock_a.img`、`assets/img/abl_stock_b.img` | 实测设备解锁前只读备份 | 来自用户设备；仅用于本机回滚参考。OPPO 固件的权利不属于本技能作者 |

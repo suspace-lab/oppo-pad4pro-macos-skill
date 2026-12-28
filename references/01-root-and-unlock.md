@@ -31,6 +31,8 @@ exploit exit=13
 
 **修复思路**：替换为有源码、针对 6.6.118 启用 reliability 模式的 **Shark-en 2.6.10**（`com.shark.kty`，GPL-3.0，上游同包名但签名不同），并把内核版本升级后的兼容问题处理好：修复版 exe 内置的 KernelSU 换成设备上现有的官方 3.3.2，避免 `pm install -r` 降级失败。
 
+> 公开仓库版：本节列出的 exe、官方 Shark APK、工程/原厂 ABL 不随仓库分发；获取渠道（原工具作者渠道、提取方法、官方 Shark release、自己设备备份）见 `SKILL.md` 的“闭源/需自备资产从哪里获取”和根目录 `PRIVATE_ASSETS.md`。
+
 ## 2. 文件和签名
 
 | 文件 | 版本 | 说明 |

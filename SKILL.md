@@ -36,6 +36,23 @@ whenToUse: 用户要在一加/OPPO 8 Elite 平板（尤其是 OPD2409）上做�
 7. 启动 macOS 安装环境：`fastboot -s <SERIAL> boot assets/img/installer_v0.17.0.img`。之后是平板触屏向导：语言/地区、布局、管理员、Wi‑Fi、确认、按住 2 秒开始。步骤与下载排障见 [macOS 安装环境](references/03-macos-installer.md)。
 8. 安装完成后重启进入 macOS；在平板的“终端”运行 `sw_vers` 验证（本版本预期 macOS 27.3.1、Build 26C91），并确认启动项/Android 是否保留。若用了默认账户 `erhai / yzddmr6`，首次登录后修改密码。
 
+## 闭源/需自备资产从哪里获取
+
+以下资产因许可/再分发原因不在本仓库。公开仓库版请按下表自备，放置路径和校验命令见根目录 [PRIVATE_ASSETS.md](PRIVATE_ASSETS.md)。
+
+| 资产 | 从哪里获取 | 校验/说明 |
+| --- | --- | --- |
+| 原版 `欧加真8E强解.exe`（8e秒解锁） | 公开仓库不托管。原工具内置的“关于”文本标注了作者 QQ `3937433501`、交流 Q 群 `1106590769`（仅转述工具内信息，未独立核实）；也可向最初分享给你该工具的人索取。 | SHA-256 `13ca44553ae9154a4b8c8ebd892368212eaced7e355e0564b794edd26acf1f84`。只从你信任的来源获取；文件名可能不同。 |
+| 修复版 exe | 不需要下载：用你自备的原版 exe + 本仓库 `fetch-public-assets.sh` 下载的 Shark-en/KernelSU APK，运行 `scripts/repack_carchive.py` 在本地重建。 | 产物应为 `95362c376c0583a9f433550425abee5b4cab69d1676c69e33b241bf47ff02f03`；步骤见 `PRIVATE_ASSETS.md`。 |
+| 工程 ABL `abl_ubl.img` | 没有独立发布页；来源是原版 exe 内的 `resources\abl_ubl.img`。合法取得原版 exe 后用 `scripts/extract-carchive.py` 提取（命令见 `PRIVATE_ASSETS.md`）。 | 必须是 SHA-256 `2ecda4c71c893b27863aade8c74d273720a94ef0b89188dc9cb4d313ccf20a72`；`flash-abl.sh` 会拒绝不符的镜像。**拿不到原版工具就无法取得该 ABL，不能用其他机型/来源替代。** |
+| 官方 Shark 2.6.35（可选回滚） | 上游只发二进制、源码仓库已移除：[GitHub Yunnijian/Shark-Releases v2.6.35](https://github.com/Yunnijian/Shark-Releases/releases/tag/v2.6.35) 的 `Shark-v2.6.35.apk`，或 [Gitee puci1/Shark releases](https://gitee.com/puci1/Shark/releases)。 | 已从 GitHub 官方 release 下载并核对 SHA-256 `78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c`，与设备上自动更新到的 2.6.35 一致。可选，不是本流程的提权版本。 |
+| 原厂 ABL 备份 `abl_stock_a/b.img` | 不是下载项：必须在**自己的设备、解锁前**只读备份；`sh scripts/flash-abl.sh` 默认模式即备份当前 `abl_a/abl_b`。 | 别人的备份不能用于你的设备或其他固件；自己没备份过就不能事后从别人那里“补回”你的原始备份。 |
+| OPD2409 C.35 全量包 | [欧加真 ROM 下载站](https://yun.daxiaamu.com/OPPO_Roms/OPPO%20Pad%204%20Pro/ColorOS%20OPD2409_16.0.10.600(CN01)%20C.35/)（夸克/迅雷/百度网盘）或 [ONFIX](http://onfix.cn/rom/1064772)。 | 必须 `OPD2409_16.0.10.600(CN01)` / `OPD2409_11.C.35_1350_202609120015`，8,159,700,318 字节；不要用 ColorOS 17 或其他版本。 |
+| Shark-en 2.6.10、KernelSU v3.3.2、installer.img v0.17.0 | 公开资产：直接运行 `sh scripts/fetch-public-assets.sh`，从各自官方/上游 release 下载并校验。 | 不需要自备。 |
+| Apple macOS 系统文件 | 安装器在平板上现场下载。 | 约 13 GiB，本仓库不提供。 |
+
+**如果拿不到原版强解工具**：本仓库只能作为流程/排障参考与公开组件下载工具，不能独立完成首次解锁。不要从不明网盘/群文件盲下 exe 或 ABL，也不要用其他型号的 ABL。若只是更新/重装已有的 macOS，按上游项目文档操作，不需要这些解锁资产。
+
 ## 按任务找文档
 
 | 要做什么 | 先读 |

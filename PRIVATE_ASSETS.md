@@ -2,6 +2,17 @@
 
 公开仓库只分发可公开的文档、脚本和公开下载链接。以下文件**不在仓库中**：原版强解工具和官方 Shark/OPPO ABL 等没有清晰的再分发许可。你若已合法取得原版工具，可以按下文自行提取/放置；`flash-abl.sh` 会核对工程 ABL 的精确 SHA-256，不会接受其他镜像。
 
+## 获取渠道
+
+| 文件 | 从哪里获取 |
+| --- | --- |
+| `oplus8e-unlock-original.exe`（原版强解工具） | 公开仓库不托管。原工具“关于”文本标注作者 QQ `3937433501`、交流 Q 群 `1106590769`（仅转述工具内信息，未独立核实）；或向最初分享给你该工具的人索取。核对 SHA-256 `13ca4455…`。 |
+| `oplus8e-unlock-SharkEn-fixed.exe` | 本地重建：用原版 exe + `fetch-public-assets.sh` 下载的 Shark-en/KernelSU APK 跑 `repack_carchive.py`，命令见下。 |
+| `abl_ubl.img` | 原版 exe 内置 `resources\abl_ubl.img`，用 `scripts/extract-carchive.py` 提取，命令见下。没有独立发布源可替代。 |
+| `Shark_official_2.6.35.apk`（可选回滚） | 上游 release：[GitHub v2.6.35](https://github.com/Yunnijian/Shark-Releases/releases/tag/v2.6.35) 或 [Gitee](https://gitee.com/puci1/Shark/releases) 的 `Shark-v2.6.35.apk`。官方该资产 SHA-256 为 `78ab80d704bd1caafce0af38e87877f3c83b010e9d9c4385b024ba1313cb2d7c`（已下载核对）。 |
+| `abl_stock_a.img` / `abl_stock_b.img` | 必须在你自己的设备解锁前，用 `sh scripts/flash-abl.sh` 默认只读模式备份；不存在可从别人处下载的“通用原厂备份”。 |
+| OPD2409 C.35 全量包 | 见 `SKILL.md` 的“闭源/需自备资产从哪里获取”或 `references/02-slot-a-and-firmware.md` 的下载链接；必须使用 OPD2409_16.0.10.600(CN01) / C.35。 |
+
 ## 清单与期望哈希
 
 | 放置路径（被 `.gitignore` 忽略） | SHA-256 | 用途 |

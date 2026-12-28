@@ -67,7 +67,7 @@ sh scripts/install-skill.sh
 
 ## 不包含的东西
 
-- 闭源/许可不明的二进制：原版与修复版强解 exe、官方 Shark 2.6.35 APK、工程 `abl_ubl.img`、原厂 ABL 备份（见 [PRIVATE_ASSETS.md](PRIVATE_ASSETS.md)，由使用者自备）。
+- 闭源/许可不明的二进制：原版与修复版强解 exe、官方 Shark 2.6.35 APK、工程 `abl_ubl.img`、原厂 ABL 备份。**每样的获取渠道和哈希已写在 [SKILL.md 的对应章节](SKILL.md) 与 [PRIVATE_ASSETS.md](PRIVATE_ASSETS.md)**：例如原版工具来自原作者的发布/交流渠道（工具内标注 QQ 群 `1106590769`），工程 ABL 从原版 exe 提取，官方 Shark 从上游 release 下载，原厂 ABL 只能从自己解锁前的设备备份。
 - 7.60 GB 的 OPD2409 C.35 全量包本体（只附元数据；链接、版本和字节数见 `references/02-slot-a-and-firmware.md`）。
 - Apple macOS 系统文件（安装器从 Apple 现场下载，约 13 GiB）。
 - 个人截图、用户序列号、个人账户/路径。
