@@ -72,6 +72,10 @@ sh scripts/install-skill.sh
 - Apple macOS 系统文件（安装器从 Apple 现场下载，约 13 GiB）。
 - 个人截图、用户序列号、个人账户/路径。
 
+## Releases
+
+- 最新清洁版见 <https://github.com/suspace-lab/oppo-pad4pro-macos-skill/releases>。历史版本如含旧信息会被清理或删除。
+
 ## 许可与责任
 
 本仓库原创文档与脚本采用 MIT 许可（[LICENSE](LICENSE)）；第三方组件（Shark-en、KernelSU、参考项目等）保留各自许可，详见 [references/06-third-party.md](references/06-third-party.md) 和 `assets/licenses/`。本仓库与 OPPO、OnePlus、Qualcomm、Apple、KernelSU、Shark 官方均无关联；解锁/ABL/全量固件/macOS 安装均有变砖、失去保修、数据全失风险，请先完整备份、仅在自有设备上操作、风险自负。
