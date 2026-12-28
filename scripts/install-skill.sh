@@ -16,6 +16,11 @@ if [ -e "$DEST" ]; then
     exit 1
 fi
 mkdir -p "$DEST_ROOT" || exit 1
-cp -R "$SRC" "$DEST" || exit 1
+if command -v rsync >/dev/null 2>&1; then
+    rsync -a --exclude='.git' "$SRC"/ "$DEST"/ || exit 1
+else
+    cp -R "$SRC" "$DEST" || exit 1
+    rm -rf "$DEST/.git"
+fi
 echo "已安装到: $DEST"
 echo "重新打开一个 DeepSeek Harness 会话后，技能目录会列出 oppo-pad4pro-macos。"
