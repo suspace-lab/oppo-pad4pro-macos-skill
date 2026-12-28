@@ -1,0 +1,13 @@
+FILE_HASH=Q6j3AmlQFIS3ZWBFGO7eGKYvlrTO9BODopEuTJnHiP4=
+FILE_SIZE=8159694913
+METADATA_HASH=mBT0U4rjbbkYu9Nl3EUGh9Cb3ZmOgqEoZsLBh8NP3H8=
+METADATA_SIZE=289088
+android_version=16
+forbid_ota_local_update=false
+ota_root_or_debug=false
+oplus_update_engine_verify_disable=0
+ota_target_version=OPD2409_11.C.35_1350_202609120015
+oplus_rom_version=V16.1.0
+security_patch=2026-09-01
+security_patch_vendor=2026-09-01
+oplus_separate_soft=24924
