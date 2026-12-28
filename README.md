@@ -74,7 +74,8 @@ sh scripts/install-skill.sh
 
 ## Releases
 
-- 最新清洁版见 <https://github.com/suspace-lab/oppo-pad4pro-macos-skill/releases>。历史版本如含旧信息会被清理或删除。
+- [v1.0.3（清洁版）](https://github.com/suspace-lab/oppo-pad4pro-macos-skill/releases/tag/v1.0.3)：最新版本。包含技能文档、脚本、许可证、证据与校验和；不含闭源二进制，也不含需要单独下载的公开 APK/installer.img。
+- 旧版本 v1.0.1 / v1.0.2 已移除。
 
 ## 许可与责任
 
